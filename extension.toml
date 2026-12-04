@@ -5,4 +5,4 @@ version = "0.1.0"
 schema_version = 1
 authors = ["seekode <nicolas@seekode.dev>"]
 repository = "https://github.com/seekode/zed-ts-snippets"
-snippets = "./snippets/typescript.json"
+snippets = ["./snippets/typescript.json", "./snippets/tsx.json"]
